@@ -6,17 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2BF3F5502F4814F20064CC95 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2BF3F54C2F4814F20064CC95 /* Assets.xcassets */; };
+		2BF3F5512F4814F20064CC95 /* ExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F54D2F4814F20064CC95 /* ExpenseView.swift */; };
+		2BF3F5522F4814F20064CC95 /* expenseTrackerAppPracticeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F54E2F4814F20064CC95 /* expenseTrackerAppPracticeApp.swift */; };
+		2BF3F5552F4815580064CC95 /* Expense.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F5542F4815540064CC95 /* Expense.swift */; };
+		2BF3F5572F4815930064CC95 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F5562F4815920064CC95 /* Category.swift */; };
+		2BF3F5592F4816210064CC95 /* ExpenseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F5582F4816190064CC95 /* ExpenseViewModel.swift */; };
+		2BF3F55B2F4817260064CC95 /* CreateExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F55A2F4817260064CC95 /* CreateExpenseView.swift */; };
+		2BF3F55E2F4817A70064CC95 /* ExpenseListRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F55D2F4817A70064CC95 /* ExpenseListRowView.swift */; };
+		2BF3F5622F48182F0064CC95 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF3F5612F48182D0064CC95 /* Constant.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2BF3F53E2F4812B40064CC95 /* expenseTrackerAppPractice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = expenseTrackerAppPractice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BF3F54C2F4814F20064CC95 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2BF3F54D2F4814F20064CC95 /* ExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseView.swift; sourceTree = "<group>"; };
+		2BF3F54E2F4814F20064CC95 /* expenseTrackerAppPracticeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = expenseTrackerAppPracticeApp.swift; sourceTree = "<group>"; };
+		2BF3F5542F4815540064CC95 /* Expense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense.swift; sourceTree = "<group>"; };
+		2BF3F5562F4815920064CC95 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		2BF3F5582F4816190064CC95 /* ExpenseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseViewModel.swift; sourceTree = "<group>"; };
+		2BF3F55A2F4817260064CC95 /* CreateExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateExpenseView.swift; sourceTree = "<group>"; };
+		2BF3F55D2F4817A70064CC95 /* ExpenseListRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseListRowView.swift; sourceTree = "<group>"; };
+		2BF3F5612F48182D0064CC95 /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		2BF3F5402F4812B40064CC95 /* expenseTrackerAppPractice */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = expenseTrackerAppPractice;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		2BF3F53B2F4812B40064CC95 /* Frameworks */ = {
@@ -32,7 +45,7 @@
 		2BF3F5352F4812B40064CC95 = {
 			isa = PBXGroup;
 			children = (
-				2BF3F5402F4812B40064CC95 /* expenseTrackerAppPractice */,
+				2BF3F54F2F4814F20064CC95 /* expenseTrackerAppPractice */,
 				2BF3F53F2F4812B40064CC95 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +56,46 @@
 				2BF3F53E2F4812B40064CC95 /* expenseTrackerAppPractice.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2BF3F54F2F4814F20064CC95 /* expenseTrackerAppPractice */ = {
+			isa = PBXGroup;
+			children = (
+				2BF3F5612F48182D0064CC95 /* Constant.swift */,
+				2BF3F55F2F4817B20064CC95 /* ViewModels */,
+				2BF3F55C2F4817950064CC95 /* Views */,
+				2BF3F5532F48154C0064CC95 /* Models */,
+				2BF3F54C2F4814F20064CC95 /* Assets.xcassets */,
+				2BF3F54E2F4814F20064CC95 /* expenseTrackerAppPracticeApp.swift */,
+			);
+			path = expenseTrackerAppPractice;
+			sourceTree = "<group>";
+		};
+		2BF3F5532F48154C0064CC95 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2BF3F5562F4815920064CC95 /* Category.swift */,
+				2BF3F5542F4815540064CC95 /* Expense.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2BF3F55C2F4817950064CC95 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2BF3F55A2F4817260064CC95 /* CreateExpenseView.swift */,
+				2BF3F55D2F4817A70064CC95 /* ExpenseListRowView.swift */,
+				2BF3F54D2F4814F20064CC95 /* ExpenseView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2BF3F55F2F4817B20064CC95 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				2BF3F5582F4816190064CC95 /* ExpenseViewModel.swift */,
+			);
+			path = ViewModels;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +112,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				2BF3F5402F4812B40064CC95 /* expenseTrackerAppPractice */,
 			);
 			name = expenseTrackerAppPractice;
 			packageProductDependencies = (
@@ -109,6 +159,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2BF3F5502F4814F20064CC95 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +170,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2BF3F5552F4815580064CC95 /* Expense.swift in Sources */,
+				2BF3F55B2F4817260064CC95 /* CreateExpenseView.swift in Sources */,
+				2BF3F5512F4814F20064CC95 /* ExpenseView.swift in Sources */,
+				2BF3F5622F48182F0064CC95 /* Constant.swift in Sources */,
+				2BF3F55E2F4817A70064CC95 /* ExpenseListRowView.swift in Sources */,
+				2BF3F5522F4814F20064CC95 /* expenseTrackerAppPracticeApp.swift in Sources */,
+				2BF3F5592F4816210064CC95 /* ExpenseViewModel.swift in Sources */,
+				2BF3F5572F4815930064CC95 /* Category.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

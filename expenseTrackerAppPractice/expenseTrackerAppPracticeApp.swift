@@ -11,7 +11,7 @@ import SwiftUI
 struct expenseTrackerAppPracticeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+			ExpenseView()
         }
     }
 }
